@@ -1,0 +1,79 @@
+{
+  "kind": "hardware",
+  "items": [
+    {
+      "company": "Moxa",
+      "country": "TW",
+      "company_website": "https://www.moxa.com",
+      "model_number": "ioLogik E1242",
+      "name": "ioLogik E1242 Universal Ethernet Remote I/O",
+      "category": "data_logger",
+      "description": "Universal Ethernet remote I/O with 4 analog inputs, 4 digital inputs and 4 configurable DIO channels. 2-port switched Ethernet. Supports Modbus TCP and RESTful API.",
+      "product_url": "https://www.moxa.com/en/products/industrial-edge-connectivity/controllers-and-ios/universal-controllers-and-i-os/iologik-e1200-series/iologik-e1242",
+      "datasheet_url": "https://cdn-cms-frontdoor-dfc8ebanh6bkb3hs.a02.azurefd.net/getmedia/7869edb4-38fb-4682-b809-909d1eb31e84/moxa-iologik-e1200-series-datasheet-v2.5.pdf",
+      "analog_input_channels": 4,
+      "digital_input_channels": 4,
+      "supports_4_20ma": true,
+      "supports_0_10v": true,
+      "channel_isolation": "group",
+      "resolution_bits": 16,
+      "power_supply": "12-36 VDC, 145 mA @ 24 VDC",
+      "operating_temp_c": "-10 to 60",
+      "modbus_tcp": true,
+      "http_rest": true,
+      "ethernet": true,
+      "voltage_ranges": {"0-10V": true},
+      "current_ranges": {"4-20mA": true},
+      "sources": [
+        {"url": "https://www.moxa.com/en/products/industrial-edge-connectivity/controllers-and-ios/universal-controllers-and-i-os/iologik-e1200-series/iologik-e1242", "kind": "manufacturer"},
+        {"url": "https://cdn-cms-frontdoor-dfc8ebanh6bkb3hs.a02.azurefd.net/getmedia/7869edb4-38fb-4682-b809-909d1eb31e84/moxa-iologik-e1200-series-datasheet-v2.5.pdf", "kind": "datasheet"}
+      ],
+      "_evidence": {
+        "analog_input_channels": {"source_url": "https://www.moxa.com/en/products/industrial-edge-connectivity/controllers-and-ios/universal-controllers-and-i-os/iologik-e1200-series/iologik-e1242", "confidence": "high", "claim": "Analog Input Channels: 4"},
+        "digital_input_channels": {"source_url": "https://www.moxa.com/en/products/industrial-edge-connectivity/controllers-and-ios/universal-controllers-and-i-os/iologik-e1200-series/iologik-e1242", "confidence": "high", "claim": "Digital Input Channels: 4"},
+        "supports_4_20ma": {"source_url": "https://www.moxa.com/en/products/industrial-edge-connectivity/controllers-and-ios/universal-controllers-and-i-os/iologik-e1200-series/iologik-e1242", "confidence": "high", "claim": "Input Range: 4-20 mA with burn-out detection"},
+        "supports_0_10v": {"source_url": "https://www.moxa.com/en/products/industrial-edge-connectivity/controllers-and-ios/universal-controllers-and-i-os/iologik-e1200-series/iologik-e1242", "confidence": "high", "claim": "Input Range: 0-10 VDC"},
+        "resolution_bits": {"source_url": "https://www.moxa.com/en/products/industrial-edge-connectivity/controllers-and-ios/universal-controllers-and-i-os/iologik-e1200-series/iologik-e1242", "confidence": "high", "claim": "Converter Resolution: 16 bits"},
+        "modbus_tcp": {"source_url": "https://www.moxa.com/en/products/industrial-edge-connectivity/controllers-and-ios/universal-controllers-and-i-os/iologik-e1200-series/iologik-e1242", "confidence": "high", "claim": "Industrial Protocols: Modbus TCP Server (Slave)"},
+        "http_rest": {"source_url": "https://www.moxa.com/en/products/industrial-edge-connectivity/controllers-and-ios/universal-controllers-and-i-os/iologik-e1200-series/iologik-e1242", "confidence": "high", "claim": "Management: RESTful API"}
+      }
+    },
+    {
+      "company": "Onset HOBO",
+      "country": "USA",
+      "company_website": "https://www.onsetcomp.com",
+      "model_number": "RX3000",
+      "name": "RX3000 Remote Monitoring Station",
+      "category": "data_logger",
+      "description": "Flexible remote data logging station with cellular, Wi-Fi or Ethernet connectivity, up to 15 smart sensors, NEMA 4X weatherproof enclosure, cloud access via HOBO/LI-COR Cloud.",
+      "product_url": "https://hobodataloggers.com/products/data-loggers/rx3000",
+      "supports_4_20ma": true,
+      "sample_rate_hz": 0.0167,
+      "local_storage_mb": 32.0,
+      "power_supply": "4V 10Ah rechargeable sealed lead-acid; external AC adapter, solar or 5-17 VDC input",
+      "operating_temp_c": "-40 to 60",
+      "enclosure_rating": "NEMA 4X",
+      "wifi": true,
+      "ethernet": true,
+      "cellular_4g": true,
+      "cloud_native": true,
+      "current_ranges": {"4-20mA": true},
+      "supported_clouds": {"vendor": true},
+      "accepts_smart_sensors": true,
+      "pricing": [
+        {"region": "US", "currency": "USD", "price": 1079.00, "tier_name": "unit", "billing_period": "one-time", "source_url": "https://hobodataloggers.com/products/data-loggers/rx3000"}
+      ],
+      "sources": [
+        {"url": "https://hobodataloggers.com/products/data-loggers/rx3000", "kind": "manufacturer"}
+      ],
+      "_evidence": {
+        "local_storage_mb": {"source_url": "https://hobodataloggers.com/products/data-loggers/rx3000", "confidence": "high", "claim": "Memory: 32 MB, 2 million measurements"},
+        "operating_temp_c": {"source_url": "https://hobodataloggers.com/products/data-loggers/rx3000", "confidence": "high", "claim": "Operating Range: -40 to 60 C"},
+        "enclosure_rating": {"source_url": "https://hobodataloggers.com/products/data-loggers/rx3000", "confidence": "high", "claim": "NEMA 4X weatherproof enclosure"},
+        "cellular_4g": {"source_url": "https://hobodataloggers.com/products/data-loggers/rx3000", "confidence": "high", "claim": "RX3003/RX3004 cellular; RX3004 Antenna: 4G LTE"},
+        "cloud_native": {"source_url": "https://hobodataloggers.com/products/data-loggers/rx3000", "confidence": "high", "claim": "Cloud-based data access through LI-COR Cloud"},
+        "pricing": {"source_url": "https://hobodataloggers.com/products/data-loggers/rx3000", "confidence": "high", "claim": "Product price 1079.00 USD"}
+      }
+    }
+  ]
+}

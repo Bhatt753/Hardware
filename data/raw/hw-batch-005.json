@@ -1,0 +1,50 @@
+{
+  "kind": "hardware",
+  "items": [
+    {
+      "company": "Graphtec",
+      "country": "JP",
+      "company_website": "https://www.graphteccorp.com",
+      "model_number": "GL840",
+      "name": "midi LOGGER GL840 (GL840-M / GL840-WV)",
+      "category": "data_logger",
+      "description": "Standalone portable multi-channel data logger. 20 channels per terminal (expandable to 200 with extension units). Photo-MOS relay scanning, all channels isolated and balanced. 7-inch color LCD, SD card storage, Ethernet + USB.",
+      "datasheet_url": "https://docs.rs-online.com/0e04/0900766b816b6a17.pdf",
+      "total_channels": 20,
+      "analog_input_channels": 20,
+      "supports_4_20ma": true,
+      "supports_0_10v": true,
+      "supports_rtd": true,
+      "supports_thermocouple": true,
+      "terminal_configuration": "M3 screw type, plug-in modules B-564 (standard) or B-565 (high-voltage)",
+      "channel_isolation": "per-channel",
+      "resolution_bits": 16,
+      "sample_rate_hz": 100.0,
+      "local_storage_mb": 4096.0,
+      "power_supply": "100-240 VAC adapter; 8.5-24 VDC input; optional 7.2V battery pack",
+      "operating_temp_c": "0 to 45 (AC); 0 to 40 (battery); 15 to 35 (battery charging)",
+      "ethernet": true,
+      "usb": true,
+      "rtd_types": {"Pt100": true, "Pt1000": true, "JPt100": true},
+      "thermocouple_types": {"K": true, "J": true, "T": true, "E": true, "N": true, "R": true, "S": true, "B": true},
+      "voltage_ranges": {"20mV": true, "50mV": true, "100mV": true, "200mV": true, "500mV": true, "1V": true, "2V": true, "5V": true, "10V": true, "20V": true, "50V": true, "100V": true, "1-5V": true},
+      "sources": [
+        {"url": "https://docs.rs-online.com/0e04/0900766b816b6a17.pdf", "kind": "datasheet", "title": "GL840 Quick Start Guide / Specifications"}
+      ],
+      "_evidence": {
+        "total_channels": {"source_url": "https://docs.rs-online.com/0e04/0900766b816b6a17.pdf", "confidence": "high", "claim": "20ch per 1 terminal or maximum 200ch available with extension unit"},
+        "channel_isolation": {"source_url": "https://docs.rs-online.com/0e04/0900766b816b6a17.pdf", "confidence": "high", "claim": "Photo MOS relay scanning system, all channels isolated, balanced input"},
+        "resolution_bits": {"source_url": "https://docs.rs-online.com/0e04/0900766b816b6a17.pdf", "confidence": "high", "claim": "16-bit Delta-Sigma A/D converter (Effective resolution: approx. 1/40,000 of ± range)"},
+        "sample_rate_hz": {"source_url": "https://docs.rs-online.com/0e04/0900766b816b6a17.pdf", "confidence": "high", "claim": "10ms/1ch MAX (GBD/CSV format)"},
+        "local_storage_mb": {"source_url": "https://docs.rs-online.com/0e04/0900766b816b6a17.pdf", "confidence": "high", "claim": "Internal memory (SD1): approx. 4GB; SD CARD2 slot up to 32 GB"},
+        "supports_rtd": {"source_url": "https://docs.rs-online.com/0e04/0900766b816b6a17.pdf", "confidence": "high", "claim": "Resistance temperature detector: Pt100, JPt100, Pt1000 (IEC751)"},
+        "supports_thermocouple": {"source_url": "https://docs.rs-online.com/0e04/0900766b816b6a17.pdf", "confidence": "high", "claim": "Thermocouple: K, J, E, T, R, S, B, N, W (WRe5-26)"},
+        "supports_4_20ma": {"source_url": "https://docs.rs-online.com/0e04/0900766b816b6a17.pdf", "confidence": "high", "claim": "Current input supported (1-5 V F.S. scaled for 4-20mA)"},
+        "ethernet": {"source_url": "https://docs.rs-online.com/0e04/0900766b816b6a17.pdf", "confidence": "high", "claim": "Ethernet (10BASE-T/100BASE-TX) provided as standard"},
+        "usb": {"source_url": "https://docs.rs-online.com/0e04/0900766b816b6a17.pdf", "confidence": "high", "claim": "USB (HighSpeed supported) provided as standard"},
+        "power_supply": {"source_url": "https://docs.rs-online.com/0e04/0900766b816b6a17.pdf", "confidence": "high", "claim": "AC adapter: 100 to 240 VAC; DC input: 8.5 to 24 VDC"},
+        "operating_temp_c": {"source_url": "https://docs.rs-online.com/0e04/0900766b816b6a17.pdf", "confidence": "high", "claim": "0 to 45 C (AC powered), 0 to 40 C (battery)"}
+      }
+    }
+  ]
+}

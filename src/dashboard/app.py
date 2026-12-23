@@ -16,6 +16,7 @@ import plotly.graph_objects as go
 import streamlit as st
 
 from src.dashboard import data
+from src.dashboard.bootstrap import bootstrap
 
 # ---------- Page config ----------
 st.set_page_config(
@@ -24,6 +25,20 @@ st.set_page_config(
     layout="wide",
     initial_sidebar_state="expanded",
 )
+
+
+@st.cache_resource
+def _run_bootstrap() -> dict:
+    """Ensure schema exists and seed the DB from raw batches if empty.
+
+    Runs once per Streamlit worker (cache_resource). Idempotent — the ingest
+    pipeline dedupes by (company, model_number) for hardware and by `name`
+    for software, so re-runs never create duplicates.
+    """
+    return bootstrap()
+
+
+_schema = _run_bootstrap()
 
 # ---------- Design system ----------
 PRIMARY = "#1E3A8A"       # deep indigo
@@ -355,8 +370,34 @@ section = st.sidebar.radio(
 st.sidebar.markdown("<div style='height: 1rem;'></div>", unsafe_allow_html=True)
 st.sidebar.markdown("---")
 
-# Live counts in sidebar
-_counts = data.overview_counts()
+# Live counts in sidebar — wrapped so any DB failure shows a clear message
+# instead of a raw SQLAlchemy stack trace on every page.
+try:
+    _counts = data.overview_counts()
+except Exception as exc:
+    st.error(
+        f"**Database error.** Could not read from `{_schema.get('database_url', '?')}`.\n\n"
+        f"`{type(exc).__name__}: {exc}`\n\n"
+        "Check that the path is reachable from the running process and that "
+        "the schema has been initialised (`python -m src.db.init`)."
+    )
+    st.stop()
+
+_ingest = _schema.get("ingest_summary", {})
+if _schema.get("tables_created") and _ingest.get("files"):
+    st.success(
+        f"Fresh deployment initialised: created "
+        f"{len(_schema['tables_created'])} tables and ingested "
+        f"{_ingest.get('persisted', 0)} records from "
+        f"{_ingest.get('files', 0)} evidence batches."
+    )
+elif _schema.get("tables_created"):
+    st.info(
+        f"Schema tables created on this host: "
+        f"**{', '.join(_schema['tables_created'][:8])}"
+        + ("…" if len(_schema['tables_created']) > 8 else "")
+        + "**. If counts show zero, load data via `python -m src.pipeline.run ingest ...`."
+    )
 st.sidebar.markdown(
     f"""
     <div style='font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em;

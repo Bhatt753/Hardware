@@ -1,0 +1,174 @@
+{
+  "kind": "software",
+  "items": [
+    {
+      "name": "ThingsBoard",
+      "vendor": "ThingsBoard, Inc.",
+      "website": "https://thingsboard.io",
+      "category": "general_iot",
+      "hosting": "hybrid",
+      "open_source": true,
+      "description": "IoT platform offered as fully managed Cloud, dedicated Private Cloud cluster, or on-premises install. Rule engine, dashboards, device management and multi-tenancy.",
+      "device_management": true,
+      "dashboards": true,
+      "cloud_storage": true,
+      "data_visualization": true,
+      "alerts": true,
+      "automation_rules": true,
+      "analytics": true,
+      "rest_api": true,
+      "mqtt": true,
+      "white_label": true,
+      "pricing": [
+        {"tier_name": "Cloud Free", "price": 0, "currency": "USD", "billing_period": "monthly", "source_url": "https://thingsboard.io/pricing/", "notes": "5 devices, 5 assets, 1M data points/mo"},
+        {"tier_name": "Cloud Prototype", "price": 49, "currency": "USD", "billing_period": "monthly", "source_url": "https://thingsboard.io/pricing/", "notes": "50 devices, 10M data points/mo"},
+        {"tier_name": "Cloud Pilot", "price": 149, "currency": "USD", "billing_period": "monthly", "source_url": "https://thingsboard.io/pricing/", "notes": "100 devices, 100M data points/mo, white labeling"},
+        {"tier_name": "Cloud Startup", "price": 399, "currency": "USD", "billing_period": "monthly", "source_url": "https://thingsboard.io/pricing/", "notes": "500 devices, 500M data points/mo"},
+        {"tier_name": "Cloud Business", "price": 749, "currency": "USD", "billing_period": "monthly", "source_url": "https://thingsboard.io/pricing/", "notes": "1000 devices, 1B data points/mo, $0.30 each extra"},
+        {"tier_name": "Private Cloud Launch", "price": 1499, "currency": "USD", "billing_period": "monthly", "source_url": "https://thingsboard.io/pricing/", "notes": "5000 devices, 99.9% SLA, 500 GB"},
+        {"tier_name": "On-premises Free", "price": 0, "currency": "USD", "billing_period": "monthly", "source_url": "https://thingsboard.io/pricing/", "notes": "100 devices, 1 production instance"},
+        {"tier_name": "On-premises Pilot", "price": 99, "currency": "USD", "billing_period": "monthly", "source_url": "https://thingsboard.io/pricing/", "notes": "License only, 100 devices"},
+        {"tier_name": "On-premises Perpetual", "price": 4999, "currency": "USD", "billing_period": "one-time", "source_url": "https://thingsboard.io/pricing/", "notes": "Starting from $4999, 1 yr updates"}
+      ],
+      "sources": [{"url": "https://thingsboard.io/pricing/", "kind": "manufacturer"}],
+      "_evidence": {
+        "dashboards": {"source_url": "https://thingsboard.io/pricing/", "confidence": "high", "claim": "Every plan includes unlimited dashboards and integrations"},
+        "analytics": {"source_url": "https://thingsboard.io/pricing/", "confidence": "high", "claim": "Trendz Analytics turns raw IoT data into insights"},
+        "automation_rules": {"source_url": "https://thingsboard.io/pricing/", "confidence": "high", "claim": "Rule engine executions metered in compute pack"},
+        "white_label": {"source_url": "https://thingsboard.io/pricing/", "confidence": "high", "claim": "Brand the platform as your own, logo/domain/colors"}
+      }
+    },
+    {
+      "name": "AWS IoT Core",
+      "vendor": "Amazon Web Services",
+      "website": "https://aws.amazon.com/iot-core",
+      "category": "hyperscaler",
+      "hosting": "cloud",
+      "open_source": false,
+      "description": "Managed cloud service to connect large numbers of IoT devices and route messages to AWS services. Device registry, Device Shadows, rules engine.",
+      "device_management": true,
+      "automation_rules": true,
+      "mqtt": true,
+      "ota_updates": true,
+      "pricing": [
+        {"tier_name": "Connectivity", "price": 0.08, "currency": "USD", "billing_period": "monthly", "source_url": "https://aws.amazon.com/iot-core/pricing/", "notes": "$0.08 per 1M connection minutes (us-east-1)"},
+        {"tier_name": "Messaging", "price": 1.00, "currency": "USD", "billing_period": "monthly", "source_url": "https://aws.amazon.com/iot-core/pricing/", "notes": "$1 per 1M MQTT/HTTP messages (first 1B)"},
+        {"tier_name": "Device Shadow", "price": 1.25, "currency": "USD", "billing_period": "monthly", "source_url": "https://aws.amazon.com/iot-core/pricing/", "notes": "$1.25 per 1M operations (ca-central-1)"},
+        {"tier_name": "Rules engine (triggered)", "price": 0.15, "currency": "USD", "billing_period": "monthly", "source_url": "https://aws.amazon.com/iot-core/pricing/"},
+        {"tier_name": "LoRaWAN messaging", "price": 2.30, "currency": "USD", "billing_period": "monthly", "source_url": "https://aws.amazon.com/iot-core/pricing/", "notes": "$2.30 per 1M messages"},
+        {"tier_name": "Free Tier (first 12 mo)", "price": 0, "currency": "USD", "billing_period": "monthly", "source_url": "https://aws.amazon.com/iot-core/pricing/", "notes": "2.25M conn min, 500k msg, 225k registry ops"}
+      ],
+      "sources": [
+        {"url": "https://aws.amazon.com/iot-core/features/", "kind": "manufacturer"},
+        {"url": "https://aws.amazon.com/iot-core/pricing/", "kind": "manufacturer"}
+      ],
+      "_evidence": {
+        "mqtt": {"source_url": "https://aws.amazon.com/iot-core/features/", "confidence": "high", "claim": "Message Broker based on MQTT Version 5.0"},
+        "automation_rules": {"source_url": "https://aws.amazon.com/iot-core/features/", "confidence": "high", "claim": "Rules Engine evaluates inbound messages and acts on business rules"},
+        "ota_updates": {"source_url": "https://aws.amazon.com/iot-core/pricing/", "confidence": "medium", "claim": "FUOTA for LoRaWAN devices (LoRaWAN-only)"}
+      }
+    },
+    {
+      "name": "Azure IoT Hub",
+      "vendor": "Microsoft",
+      "website": "https://azure.microsoft.com/en-us/products/iot-hub",
+      "category": "hyperscaler",
+      "hosting": "cloud",
+      "open_source": false,
+      "description": "Cloud back-end for connecting, monitoring and managing IoT devices with bidirectional messaging and per-device authentication.",
+      "device_management": true,
+      "analytics": true,
+      "mqtt": true,
+      "ota_updates": true,
+      "pricing": [
+        {"tier_name": "Free (F1)", "price": 0, "currency": "USD", "billing_period": "monthly", "source_url": "https://azure.microsoft.com/en-us/pricing/details/iot-hub/", "notes": "8k messages/day per unit, 500-device limit"},
+        {"tier_name": "Basic B1", "price": null, "currency": "USD", "billing_period": "monthly", "source_url": "https://azure.microsoft.com/en-us/pricing/details/iot-hub/", "notes": "400k msg/day; no device management"},
+        {"tier_name": "Standard S1", "price": null, "currency": "USD", "billing_period": "monthly", "source_url": "https://azure.microsoft.com/en-us/pricing/details/iot-hub/", "notes": "400k msg/day; device twins, IoT Edge"},
+        {"tier_name": "Standard S3", "price": null, "currency": "USD", "billing_period": "monthly", "source_url": "https://azure.microsoft.com/en-us/pricing/details/iot-hub/", "notes": "300M msg/day per unit"}
+      ],
+      "sources": [
+        {"url": "https://azure.microsoft.com/en-us/products/iot-hub", "kind": "manufacturer"},
+        {"url": "https://azure.microsoft.com/en-us/pricing/details/iot-hub/", "kind": "manufacturer"}
+      ],
+      "_evidence": {
+        "device_management": {"source_url": "https://azure.microsoft.com/en-us/pricing/details/iot-hub/", "confidence": "high", "claim": "Device Management, Device Twin, Module Twin (Standard-only)"},
+        "mqtt": {"source_url": "https://azure.microsoft.com/en-us/products/iot-hub", "confidence": "high", "claim": "Supported protocols: MQTT and MQTT over WebSockets"},
+        "ota_updates": {"source_url": "https://azure.microsoft.com/en-us/products/iot-hub", "confidence": "high", "claim": "Device Update for IoT Hub enables OTA deployment"}
+      }
+    },
+    {
+      "name": "Blynk",
+      "vendor": "Blynk Inc.",
+      "website": "https://blynk.io",
+      "category": "general_iot",
+      "hosting": "hybrid",
+      "open_source": false,
+      "description": "IoT platform for connecting hardware over Wi-Fi/cellular/LoRaWAN/satellite with no-code web and mobile apps, dashboards, automations and OTA.",
+      "device_management": true,
+      "real_time_monitoring": true,
+      "dashboards": true,
+      "cloud_storage": true,
+      "data_visualization": true,
+      "alerts": true,
+      "automation_rules": true,
+      "analytics": true,
+      "rest_api": true,
+      "mqtt": true,
+      "ota_updates": true,
+      "multi_tenant": true,
+      "white_label": true,
+      "pricing": [
+        {"tier_name": "Free", "price": 0, "currency": "USD", "billing_period": "monthly", "source_url": "https://blynk.io/pricing", "notes": "5 devices, 1 user, 100k messages, 1 week retention"},
+        {"tier_name": "Starter", "price": 29, "currency": "USD", "billing_period": "monthly", "source_url": "https://blynk.io/pricing", "notes": "10 devices, 10M messages, 1 month retention"},
+        {"tier_name": "Prototype", "price": 99, "currency": "USD", "billing_period": "monthly", "source_url": "https://blynk.io/pricing", "notes": "50 devices, unlimited messages, multi-tenancy"},
+        {"tier_name": "Production", "price": 199, "currency": "USD", "billing_period": "monthly", "source_url": "https://blynk.io/pricing", "notes": "100-1000 devices, $199-1099/mo, 99.95% SLA"}
+      ],
+      "sources": [
+        {"url": "https://blynk.io/pricing", "kind": "manufacturer"},
+        {"url": "https://blynk.io/platform/web-console", "kind": "manufacturer"},
+        {"url": "https://blynk.io/platform/hardware-and-connectivity", "kind": "manufacturer"}
+      ],
+      "_evidence": {
+        "dashboards": {"source_url": "https://blynk.io/platform/web-console", "confidence": "high", "claim": "Build dashboards for aggregated analytics and data visualization"},
+        "mqtt": {"source_url": "https://blynk.io/platform/hardware-and-connectivity", "confidence": "high", "claim": "Connect via MQTT, HTTP, Webhooks"},
+        "ota_updates": {"source_url": "https://blynk.io/platform/web-console", "confidence": "high", "claim": "Over-the-air (OTA) firmware updates"},
+        "multi_tenant": {"source_url": "https://blynk.io/platform/web-console", "confidence": "high", "claim": "Flexible multi-tenant structure"}
+      }
+    },
+    {
+      "name": "Ubidots",
+      "vendor": "Ubidots Inc.",
+      "website": "https://ubidots.com",
+      "category": "general_iot",
+      "hosting": "cloud",
+      "open_source": false,
+      "description": "Industrial IoT platform that ingests device telemetry, visualizes it on dashboards, triggers alerts and automated actions. Supports white-label apps.",
+      "device_management": true,
+      "real_time_monitoring": true,
+      "dashboards": true,
+      "data_visualization": true,
+      "alerts": true,
+      "automation_rules": true,
+      "analytics": true,
+      "mqtt": true,
+      "modbus": true,
+      "multi_tenant": true,
+      "white_label": true,
+      "pricing": [
+        {"tier_name": "Professional", "price": 99, "currency": "USD", "billing_period": "monthly", "source_url": "https://ubidots.com/pricing", "notes": "50 devices (+$2 each up to 1000), 10M dots/mo, 6 mo retention"},
+        {"tier_name": "Industrial", "price": null, "currency": "USD", "billing_period": "monthly", "source_url": "https://ubidots.com/pricing", "notes": "Custom; 1 to thousands of devices, 24 mo retention"},
+        {"tier_name": "Enterprise", "price": null, "currency": "USD", "billing_period": "monthly", "source_url": "https://ubidots.com/pricing", "notes": "Custom; private deployment, SSO, SLAs"}
+      ],
+      "sources": [
+        {"url": "https://ubidots.com/pricing", "kind": "manufacturer"},
+        {"url": "https://ubidots.com/platform", "kind": "manufacturer"}
+      ],
+      "_evidence": {
+        "dashboards": {"source_url": "https://ubidots.com/platform", "confidence": "high", "claim": "Real-Time IoT Dashboards with 20+ widget types"},
+        "mqtt": {"source_url": "https://ubidots.com/platform", "confidence": "high", "claim": "Ingest data using MQTT, HTTP, TCP or UDP"},
+        "multi_tenant": {"source_url": "https://ubidots.com/pricing", "confidence": "high", "claim": "Multi-tenant deployments without central account intervention"},
+        "white_label": {"source_url": "https://ubidots.com/pricing", "confidence": "high", "claim": "White-labeled apps"}
+      }
+    }
+  ]
+}

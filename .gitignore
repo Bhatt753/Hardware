@@ -9,13 +9,19 @@ venv/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
-data/*.db
-data/raw/*
+
+# Data folder — commit the research DB and the evidence batches so deployed
+# apps (Streamlit Cloud, Render, Railway) can open them. Local scratch files
+# and large downloaded datasheets stay ignored.
+data/*.db-journal
+data/*.sqlite-journal
+data/*.wal
+data/*.shm
 data/processed/*
 data/datasheets/*
-!data/raw/.gitkeep
 !data/processed/.gitkeep
 !data/datasheets/.gitkeep
+
 logs/*.log
 .DS_Store
 .vscode/

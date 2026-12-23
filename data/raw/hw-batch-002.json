@@ -1,0 +1,80 @@
+{
+  "kind": "hardware",
+  "items": [
+    {
+      "company": "Advantech",
+      "country": "TW",
+      "company_website": "https://www.advantech.com",
+      "model_number": "ADAM-6017",
+      "name": "ADAM-6017 8AI/2DO IoT Modbus/SNMP/MQTT Ethernet Remote I/O",
+      "category": "data_logger",
+      "description": "Ethernet remote I/O module with 8 analog inputs (V/mA) and 2 digital outputs, supporting Modbus TCP, SNMP, MQTT and RESTful API. Includes GCL logic and Azure cloud data update.",
+      "product_url": "https://www.advantech.com/en/products/a67f7853-013a-4b50-9b20-01798c56b090/adam-6017/mod_426ac8aa-4c77-4e4e-aed7-b41b9b387cf9",
+      "datasheet_url": "https://advdownload.advantech.com/productfile/PIS/ADAM-6017/file/ADAM-60_62_63_DS(030926)20260310143336.pdf",
+      "analog_input_channels": 8,
+      "digital_output_channels": 2,
+      "supports_4_20ma": true,
+      "supports_0_10v": true,
+      "resolution_bits": 16,
+      "sample_rate_hz": 100.0,
+      "power_supply": "10-30 VDC",
+      "operating_temp_c": "-40 to 70",
+      "modbus_tcp": true,
+      "mqtt": true,
+      "http_rest": true,
+      "ethernet": true,
+      "cloud_native": true,
+      "voltage_ranges": {"0-10V": true},
+      "current_ranges": {"4-20mA": true, "0-20mA": true},
+      "supported_clouds": {"azure": true},
+      "sources": [
+        {"url": "https://www.advantech.com/en/products/a67f7853-013a-4b50-9b20-01798c56b090/adam-6017/mod_426ac8aa-4c77-4e4e-aed7-b41b9b387cf9", "kind": "manufacturer", "title": "ADAM-6017 product page"}
+      ],
+      "_evidence": {
+        "analog_input_channels": {"source_url": "https://www.advantech.com/en/products/a67f7853-013a-4b50-9b20-01798c56b090/adam-6017/mod_426ac8aa-4c77-4e4e-aed7-b41b9b387cf9", "confidence": "high", "claim": "Analog Input Channels: 8"},
+        "supports_4_20ma": {"source_url": "https://www.advantech.com/en/products/a67f7853-013a-4b50-9b20-01798c56b090/adam-6017/mod_426ac8aa-4c77-4e4e-aed7-b41b9b387cf9", "confidence": "high", "claim": "Input Range includes 4-20 mA"},
+        "supports_0_10v": {"source_url": "https://www.advantech.com/en/products/a67f7853-013a-4b50-9b20-01798c56b090/adam-6017/mod_426ac8aa-4c77-4e4e-aed7-b41b9b387cf9", "confidence": "high", "claim": "Input Range includes 0-10 V"},
+        "resolution_bits": {"source_url": "https://www.advantech.com/en/products/a67f7853-013a-4b50-9b20-01798c56b090/adam-6017/mod_426ac8aa-4c77-4e4e-aed7-b41b9b387cf9", "confidence": "high", "claim": "Resolution: 16-bit"},
+        "sample_rate_hz": {"source_url": "https://www.advantech.com/en/products/a67f7853-013a-4b50-9b20-01798c56b090/adam-6017/mod_426ac8aa-4c77-4e4e-aed7-b41b9b387cf9", "confidence": "high", "claim": "Sampling Rates: 100 S/s (sum)"},
+        "mqtt": {"source_url": "https://www.advantech.com/en/products/a67f7853-013a-4b50-9b20-01798c56b090/adam-6017/mod_426ac8aa-4c77-4e4e-aed7-b41b9b387cf9", "confidence": "high", "claim": "Protocols: MQTT(TLS)"},
+        "modbus_tcp": {"source_url": "https://www.advantech.com/en/products/a67f7853-013a-4b50-9b20-01798c56b090/adam-6017/mod_426ac8aa-4c77-4e4e-aed7-b41b9b387cf9", "confidence": "high", "claim": "Protocols: Modbus TCP"},
+        "http_rest": {"source_url": "https://www.advantech.com/en/products/a67f7853-013a-4b50-9b20-01798c56b090/adam-6017/mod_426ac8aa-4c77-4e4e-aed7-b41b9b387cf9", "confidence": "high", "claim": "Protocols: RESTful API"}
+      }
+    },
+    {
+      "company": "ICP DAS",
+      "country": "TW",
+      "company_website": "https://www.icpdas.com",
+      "model_number": "PET-7217",
+      "name": "PET-7217 PoE 8-ch AI, 4-ch DO I/O Module",
+      "category": "data_logger",
+      "description": "PoE Ethernet remote I/O module with 2-port switch, 8 differential analog inputs (V or mA, jumper-selectable), 4 open-collector digital outputs. Modbus TCP/UDP.",
+      "product_url": "https://www.icpdas.com/en/product/PET-7217",
+      "datasheet_url": "https://www.icpdas.com/web/product/download/io_and_unit/ethernet/et7000_et7200/document/data_sheet/ET-7x17_PET-7x17_en.pdf",
+      "analog_input_channels": 8,
+      "digital_output_channels": 4,
+      "supports_4_20ma": true,
+      "resolution_bits": 16,
+      "sample_rate_hz": 10.0,
+      "power_supply": "PoE (IEEE 802.3af Class 1) or +12 to +48 VDC",
+      "operating_temp_c": "-25 to 75",
+      "modbus_tcp": true,
+      "ethernet": true,
+      "current_ranges": {"4-20mA": true, "0-20mA": true, "+-20mA": true},
+      "sources": [
+        {"url": "https://www.icpdas.com/en/product/PET-7217", "kind": "manufacturer", "title": "PET-7217 product page"},
+        {"url": "https://www.icpdas.com/web/product/download/io_and_unit/ethernet/et7000_et7200/document/data_sheet/ET-7x17_PET-7x17_en.pdf", "kind": "datasheet"}
+      ],
+      "_evidence": {
+        "analog_input_channels": {"source_url": "https://www.icpdas.com/en/product/PET-7217", "confidence": "high", "claim": "Analog Input Channels: 8 (Differential)"},
+        "digital_output_channels": {"source_url": "https://www.icpdas.com/en/product/PET-7217", "confidence": "high", "claim": "Digital Output Channels: 4, Isolated Open Collector"},
+        "supports_4_20ma": {"source_url": "https://www.icpdas.com/en/product/PET-7217", "confidence": "high", "claim": "Range: +-20 mA, 0-20 mA, 4-20 mA (Jumper Selectable)"},
+        "resolution_bits": {"source_url": "https://www.icpdas.com/en/product/PET-7217", "confidence": "high", "claim": "Resolution: 16-bit"},
+        "sample_rate_hz": {"source_url": "https://www.icpdas.com/en/product/PET-7217", "confidence": "medium", "claim": "Normal 10 Hz / Fast 50 Hz total channels"},
+        "power_supply": {"source_url": "https://www.icpdas.com/en/product/PET-7217", "confidence": "high", "claim": "PoE IEEE 802.3af Class1 or +12 to +48 VDC"},
+        "operating_temp_c": {"source_url": "https://www.icpdas.com/en/product/PET-7217", "confidence": "high", "claim": "Operating Temperature -25 to +75 C"},
+        "modbus_tcp": {"source_url": "https://www.icpdas.com/en/product/PET-7217", "confidence": "high", "claim": "Protocol: Modbus TCP, Modbus UDP"}
+      }
+    }
+  ]
+}

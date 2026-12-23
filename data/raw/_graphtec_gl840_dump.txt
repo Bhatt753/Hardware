@@ -1,0 +1,214 @@
+=== PAGE 1 ===
+GL840
+midi LOGGER
+Quick Start Guide
+604849022   GL840-UM-852
+=== PAGE 2 ===
+Contents
+Thank you for choosing Graphtec midi LOGGER GL840. 
+The Quick Start Guide is to assist you with basic operations. 
+Please refer to the  USER’ S MANUAL (PDF) in the CD-ROM for more 
+in-depth information.
+Nomenclature ……………………………………………………… 2
+Connection Procedures ……………………………………………3
+Safety Guide for using GL840  …………………………………… 5
+Descriptions of the Control Panel Keys ………………………… 7
+Descriptions of the Menu Screens …………………………… 10
+Measurement Procedure…………………………………………11
+ 1. Preparations : Hardware set up for recording  ………………………………11
+ 2. Setup : Menu Operation ……………………………………………………… 12
+ 3. Data record : How to Record ………………………………………………… 15
+ 4. Data Replay : How to Replay Recorded Data …………………………… 16
+Additional Features …………………………………………… 17
+ Trigger Functions to Control Recording Start/Stop Operations …………… 17
+ Span, Trace and Position Functions to Adjust the Waveform Display ……… 19
+Specifications ………………………………………………………20
+ Standard Specifications …………………………………………………………20
+ External Input/Output Functions …………………………………………………20
+ Common specification of the terminal in the input section ………………… 21
+ Specification of input section (GL840-M with standard terminal) …………………… 21
+ Specification of input section (GL840-WV Withstand High Voltage high-precision terminal) … 22
+Installation Guide …………………………………………………22
+Check the exterior of the unit to ensure that there are no cracks, defects, or 
+any other damages before use.
+ Quick Start Guide : 1     Ferrite core: 1     CD-ROM : 1
+ AC cable/AC adapter : 1
+Accessories
+1
+=== PAGE 3 ===
+2
+Nomenclature
+Two battery pack can be installed
+(Battery pack is the option B-569)
+Battery cover
+Monitor Power switchControl panel keys
+Label
+Bottom Panel
+Front Panel
+Power jack for humidity sensor
+Humidity sensor
+(Option: when using the B-530)
+GND terminal
+Operation status LED
+ POWER
+ START
+ CHARGEAC adapter jack
+SD CARD2
+External input/output terminals
+ LOGIC/PULSE
+ EXT TRIG/SAMPLE
+ ALARM
+Input/out put cable for GL
+(Cable is the option B-513)
+(Option: when using 
+ Temperature and humidity sensor
+ 4ch voltage/temperature terminal
+ 3-axis acceleration/temperature sensor
+ 4ch thermistor terminal
+ Adapter for AC current sensor
+ CO2 sensor
+ Illumination/ultraviolet sensor
+ Branch adapter for GS.)
+Wireless unit
+(Option: when using the B-568)
+Tilt foot
+ Standard terminal (B-564)
+ Withstand High Voltage high-precision terminal
+  (B-565)
+Analog signal input terminalsTop Panel
+LAN interface terminal USB interface terminal
+GS sensor and terminal/
+adapter connection terminal
+Wireless LAN 
+connection terminal
+=== PAGE 4 ===
+Connection Procedures
+A
+B
+b b
+Voltage inputCH1...................................................CH20. Thermocouple input
+Resistance temperature detector input Current input
++
+-
+b
++
+-
+Compensation wire is
+used if it is required.
++
+-
+DC voltage input
++
+-
++
+-
+Orange with red dotted line : 1
+Orange with black dotted line : 2
+Grey with red dotted line : 3
+Grey with black dotted line : 4
+White with red dotted line : 1
+White with black dotted line : 2
+Yellow with red dotted line : 3
+Yellow with black dotted line : 4
+Pink with red dotted line : Trigger input/
+  external sampling input
+Shielded GND
+Logic/pulse
+input
+Alarm output
+< Signal assignment >
+Pink with black dotted line
+Connect the AC Adapter
+Connect the DC output of the AC adapter to the 
+connector marked as "DC LINE" on the GL840.
+Connect the Grounding Cable
+Use a flathead screwdriver to push the button above 
+the GND terminal while connecting the ground
+cable to the GL840. Connect the other end of the 
+cable to ground.
+Lead wire resistance should be 
+10 □ or less per wire, three 
+wires need to be same length.
+Shunt resister
+Ex: Current signal is converted to voltage using a 
+shunt register.
+For 4 to 20mA current input, install the 250ohms 
+(0.1%)shunt resister to convert the signal to 1 to 
+5V.Note: Graphtec offers B-551 250ohm.
+Connect to the Analog Input Terminals
+CAUTION: Connect wires to the specified channel, the channel number is shown on top of the terminal block.
+Connect the External Input/Output Cable
+* The B-513 input/output cable for GL (sold separately) is required for connecting input/output signals.
+(For logic/pulse input, alarm output, trigger input and external sampling pulse input)
+3
+=== PAGE 5 ===
+Mounting SD CARD 2
+CAUTION: To remove a SD card, push in gently to release the card before pulling.
+The POWER LED blinks while GL840 is accessing the SD memory card.
+* SD card must be unlocked.
+< How to mount >
+(1) Open the protective cover 
+to the SD CARD slot.
+(2) Insert the SD memory 
+card until it clicks and is 
+firmly placed inside the 
+slot.
+< How to remove >
+(1) The SD memory card is 
+released by pushing 
+gently on the card. 
+Then, pull to remove the 
+card.
+4
+Internal memory
+ The internal memory is displayed as SD1 or SD CARD1 
+ The internal memory is not removable.
+A-type connector B-type connector
+Connect with PC
+GL840 midi LOGGER complies with the EMC Directive the supplied ferrite core is attached to the USB cable.
+When connecting with the USB cable, the USB driver must be installed to the PC. For information about how to 
+install, refer to the "USB Driver Installation Manual" in the supplied CD-ROM.
+To connect a PC using a USB 
+cable, attach the supplied ferrite 
+core to the USB cable as shown.
+To connect GL840 and PC, use a cable with A-type 
+and B-type connectors.
+USB cable
+Ferrite core (Supplied)
+=== PAGE 6 ===
+Safety Guide for using GL840
+Maximum input voltage of standard terminal (B-564)
+If a voltage exceeding the specified value goes into the instrument, the electrical 
+relay in the input will be damaged. Never input voltage level exceeding the 
+specified value at any moment.
+< Between +/– terminals(A) >
+ Maximum input voltage: 60Vp-p (Ranges set in 20mV to 2V)
+110Vp-p (Ranges set in 5V to 100V)
+< Between Channel to channel (B) >
+ Maximum input voltage: 60Vp-p
+ Withstand voltage: 350 Vp-p at 1 minute
+< Between Channel to GND (C) >
+ Maximum input voltage: 60Vp-p
+ Withstand voltage: 350 Vp-p at 1 minute
+Maximum input voltage of Withstand High Voltage high-precision terminal (B-565)
+If a voltage exceeding the specified value goes into the instrument, the electrical 
+relay in the input will be damaged.
+Never input voltage level exceeding the specified value at any moment.
+Warm-up
+GL840 requires approximately 30 minutes warm-up time to deliver the optimum 
+performance.
+Unused channels
+The analog input section can frequently have cases of impedance.
+Left open, measured value may  fluctuate due to noise.
+To rectify, set unused channels to "Off" in the AMP setting menu or 
+short the + and –- terminals for better result.
+< Between +/– terminals(A) >
+ Maximum input voltage: 60Vp-p (Ranges set in 20mV to 2V)
+110Vp-p (Ranges set in 5V to 100V)
+< Between Channel to channel (B) >
+ Maximum input voltage: 600Vp-p
+ Withstand voltage: 600Vp-p
+< Between Channel to GND (C) >
+ Maximum input voltage: 300Vp-p
+ Withstand voltage: 2300 VACrms at 1 minute
+5

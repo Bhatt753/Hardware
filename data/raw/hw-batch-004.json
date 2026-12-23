@@ -1,0 +1,74 @@
+{
+  "kind": "hardware",
+  "items": [
+    {
+      "company": "Campbell Scientific",
+      "country": "USA",
+      "company_website": "https://www.campbellsci.com",
+      "model_number": "CR1000Xe",
+      "name": "CR1000Xe Measurement and Control Datalogger",
+      "category": "data_logger",
+      "description": "Low-power measurement and control datalogger for remote environmental applications (hydrology, meteorology, solar, geotech). Programs and data stored in non-volatile flash memory. Replaces the CR1000X.",
+      "product_url": "https://www.campbellsci.com/products/cr1000xe",
+      "analog_input_channels": 16,
+      "digital_input_channels": 8,
+      "supports_4_20ma": true,
+      "supports_thermocouple": true,
+      "resolution_bits": 24,
+      "sample_rate_hz": 1000.0,
+      "local_storage_mb": 72.0,
+      "power_supply": "10-36 VDC input",
+      "operating_temp_c": "-40 to 70 (standard), -55 to 85 (extended)",
+      "rs485": true,
+      "rs232": true,
+      "ethernet": true,
+      "usb": true,
+      "current_ranges": {"4-20mA": true, "0-20mA": true},
+      "sources": [
+        {"url": "https://www.campbellsci.com/products/cr1000xe", "kind": "manufacturer"},
+        {"url": "https://www.campbellsci.com/resources/documents/35853-cr1000xcr1000xe-product-manual-pdf", "kind": "datasheet", "title": "CR1000X/CR1000Xe Product Manual"}
+      ],
+      "_evidence": {
+        "analog_input_channels": {"source_url": "https://www.campbellsci.com/products/cr1000xe", "confidence": "high", "claim": "16 single-ended or 8 differential"},
+        "resolution_bits": {"source_url": "https://www.campbellsci.com/products/cr1000xe", "confidence": "high", "claim": "ADC 24-bit"},
+        "sample_rate_hz": {"source_url": "https://www.campbellsci.com/products/cr1000xe", "confidence": "high", "claim": "Maximum Scan Rate 1000 Hz"},
+        "local_storage_mb": {"source_url": "https://www.campbellsci.com/products/cr1000xe", "confidence": "high", "claim": "4 MB SRAM + 72 MB flash"},
+        "supports_4_20ma": {"source_url": "https://www.campbellsci.com/products/cr1000xe", "confidence": "high", "claim": "Two analog inputs can measure 4-20 mA or 0-20 mA natively"},
+        "power_supply": {"source_url": "https://www.campbellsci.com/products/cr1000xe", "confidence": "high", "claim": "Power Requirements: 10-36 Vdc input"},
+        "operating_temp_c": {"source_url": "https://www.campbellsci.com/products/cr1000xe", "confidence": "high", "claim": "-40 to +70 C standard; -55 to +85 C extended"},
+        "rs485": {"source_url": "https://www.campbellsci.com/products/cr1000xe", "confidence": "high", "claim": "Communications Ports: RS-485"},
+        "rs232": {"source_url": "https://www.campbellsci.com/products/cr1000xe", "confidence": "high", "claim": "Communications Ports: RS-232"},
+        "ethernet": {"source_url": "https://www.campbellsci.com/products/cr1000xe", "confidence": "high", "claim": "Directly connects to Ethernet"},
+        "usb": {"source_url": "https://www.campbellsci.com/products/cr1000xe", "confidence": "high", "claim": "Communications Ports: USB-C"}
+      }
+    },
+    {
+      "company": "Comet System",
+      "country": "CZ",
+      "company_website": "https://www.cometsystem.com",
+      "model_number": "MS6D",
+      "name": "MS6D Multichannel Data Logger",
+      "category": "data_logger",
+      "description": "Comet MS6 family rack/case multichannel data logger with thermocouple, Pt1000 and optional RS485 sensor inputs. USB and Ethernet host interfaces.",
+      "product_url": "https://www.cometsystem.com/support/faq-ms55d-ms6d",
+      "supports_rtd": true,
+      "supports_thermocouple": true,
+      "operating_temp_c": "0 to 50",
+      "rs485": true,
+      "ethernet": true,
+      "usb": true,
+      "rtd_types": {"Pt1000": true},
+      "sources": [
+        {"url": "https://www.cometsystem.com/support/faq-ms55d-ms6d", "kind": "manufacturer", "title": "MS55D/MS6D FAQ"}
+      ],
+      "_evidence": {
+        "supports_rtd": {"source_url": "https://www.cometsystem.com/support/faq-ms55d-ms6d", "confidence": "medium", "claim": "Pt1000 input referenced in FAQ; 3/4-wire RTD not supported"},
+        "supports_thermocouple": {"source_url": "https://www.cometsystem.com/support/faq-ms55d-ms6d", "confidence": "medium", "claim": "Thermocouple temperature measurement with cold-junction compensation"},
+        "operating_temp_c": {"source_url": "https://www.cometsystem.com/support/faq-ms55d-ms6d", "confidence": "medium", "claim": "Standard temperature range is 0 to 50 C"},
+        "rs485": {"source_url": "https://www.cometsystem.com/support/faq-ms55d-ms6d", "confidence": "medium", "claim": "RS485 communication interface for PC"},
+        "ethernet": {"source_url": "https://www.cometsystem.com/support/faq-ms55d-ms6d", "confidence": "high", "claim": "Data logger can communicate with 230400 Bd via USB and Ethernet"},
+        "usb": {"source_url": "https://www.cometsystem.com/support/faq-ms55d-ms6d", "confidence": "high", "claim": "Data logger can communicate with 230400 Bd via USB and Ethernet"}
+      }
+    }
+  ]
+}

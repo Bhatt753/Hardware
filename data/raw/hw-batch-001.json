@@ -1,0 +1,87 @@
+{
+  "kind": "hardware",
+  "items": [
+    {
+      "company": "Novus Automation",
+      "country": "BR",
+      "company_website": "https://www.novusautomation.com",
+      "model_number": "FieldLogger",
+      "name": "Versatile Data Logger FieldLogger",
+      "category": "data_logger",
+      "description": "Multichannel industrial data logger for continuous monitoring of temperature, humidity and other analog and digital variables. 8 universal analog inputs, 8 configurable digital I/Os, 2 relay outputs, and Ethernet, USB and RS485 connectivity.",
+      "product_url": "https://www.novusautomation.com/en/product/fieldlogger",
+      "analog_input_channels": 8,
+      "supports_4_20ma": true,
+      "supports_rtd": true,
+      "supports_thermocouple": true,
+      "resolution_bits": 24,
+      "sample_rate_hz": 1000.0,
+      "power_supply": "100-240 VAC or 12-30 VDC (optional)",
+      "rs485": true,
+      "modbus_rtu": true,
+      "modbus_tcp": true,
+      "mqtt": true,
+      "ethernet": true,
+      "usb": true,
+      "rtd_types": {"Pt100": true, "Pt1000": true},
+      "current_ranges": {"4-20mA": true},
+      "sources": [
+        {"url": "https://www.novusautomation.com/en/product/fieldlogger", "kind": "manufacturer", "title": "Versatile Data Logger FieldLogger"}
+      ],
+      "_evidence": {
+        "analog_input_channels": {"source_url": "https://www.novusautomation.com/en/product/fieldlogger", "confidence": "high", "claim": "8 universal analog input channels: Thermocouples, V, mV, mA, Pt100 and Pt1000"},
+        "resolution_bits": {"source_url": "https://www.novusautomation.com/en/product/fieldlogger", "confidence": "high", "claim": "24-bit A/D conversion resolution"},
+        "sample_rate_hz": {"source_url": "https://www.novusautomation.com/en/product/fieldlogger", "confidence": "medium", "claim": "Up to 1000 readings/second (per-channel scope not stated)"},
+        "supports_rtd": {"source_url": "https://www.novusautomation.com/en/product/fieldlogger", "confidence": "high", "claim": "Supports Pt100 and Pt1000 inputs"},
+        "supports_thermocouple": {"source_url": "https://www.novusautomation.com/en/product/fieldlogger", "confidence": "high", "claim": "Thermocouple inputs listed (specific TC types not enumerated on main page)"},
+        "supports_4_20ma": {"source_url": "https://www.novusautomation.com/en/product/fieldlogger", "confidence": "high", "claim": "mA input listed among universal channel types"},
+        "rs485": {"source_url": "https://www.novusautomation.com/en/product/fieldlogger", "confidence": "high", "claim": "RS485 interface (Modbus master or slave)"},
+        "modbus_tcp": {"source_url": "https://www.novusautomation.com/en/product/fieldlogger", "confidence": "high", "claim": "Modbus communication via Ethernet (Modbus TCP)"},
+        "mqtt": {"source_url": "https://www.novusautomation.com/en/product/fieldlogger", "confidence": "medium", "claim": "New FieldLogger version with MQTT support (2025 news)"},
+        "ethernet": {"source_url": "https://www.novusautomation.com/en/product/fieldlogger", "confidence": "high", "claim": "Ethernet interface"},
+        "usb": {"source_url": "https://www.novusautomation.com/en/product/fieldlogger", "confidence": "high", "claim": "USB-device and USB-host interfaces"}
+      }
+    },
+    {
+      "company": "DATAQ Instruments",
+      "country": "USA",
+      "company_website": "https://www.dataq.com",
+      "model_number": "DI-2008",
+      "name": "DI-2008 Thermocouple and Voltage Data Acquisition System",
+      "category": "data_logger",
+      "description": "USB thermocouple and voltage data acquisition system with 8 electrically isolated differential analog inputs and 7 bi-directional digital ports. 16-bit resolution. Free WinDaq software.",
+      "product_url": "https://www.dataq.com/products/di-2008/",
+      "datasheet_url": "https://www.dataq.com/resources/pdfs/datasheets/di-2008-usb-daq-datasheet.pdf",
+      "analog_input_channels": 8,
+      "digital_input_channels": 7,
+      "supports_4_20ma": true,
+      "supports_thermocouple": true,
+      "terminal_configuration": "Differential, isolated; two 16-position terminal strips",
+      "channel_isolation": "per-channel",
+      "resolution_bits": 16,
+      "sample_rate_hz": 2000.0,
+      "power_supply": "USB bus powered (0.75 W); +15 VDC excitation output",
+      "operating_temp_c": "0 to 70",
+      "usb": true,
+      "thermocouple_types": {"K": true, "J": true, "T": true, "E": true, "N": true, "R": true, "S": true, "B": true},
+      "current_ranges": {"4-20mA": true},
+      "pricing": [
+        {"region": "US", "currency": "USD", "price": 599.00, "tier_name": "unit", "billing_period": "one-time", "source_url": "https://www.dataq.com/products/di-2008/", "notes": "Shown with struck-through $698; optional ChannelStretch unlock $99"}
+      ],
+      "sources": [
+        {"url": "https://www.dataq.com/products/di-2008/", "kind": "manufacturer", "title": "DI-2008 product page"},
+        {"url": "https://www.dataq.com/resources/pdfs/datasheets/di-2008-usb-daq-datasheet.pdf", "kind": "datasheet"}
+      ],
+      "_evidence": {
+        "analog_input_channels": {"source_url": "https://www.dataq.com/products/di-2008/", "confidence": "high", "claim": "Specifications: Number of Channels: 8"},
+        "digital_input_channels": {"source_url": "https://www.dataq.com/products/di-2008/", "confidence": "high", "claim": "7 bi-directional digital ports"},
+        "channel_isolation": {"source_url": "https://www.dataq.com/products/di-2008/", "confidence": "high", "claim": "Each analog input is electrically isolated from other channels and from ground"},
+        "resolution_bits": {"source_url": "https://www.dataq.com/products/di-2008/", "confidence": "high", "claim": "16-bit measurements"},
+        "sample_rate_hz": {"source_url": "https://www.dataq.com/products/di-2008/", "confidence": "medium", "claim": "Single enabled channel: 2000 S/s; 200 S/s with 2+ channels"},
+        "thermocouple_types": {"source_url": "https://www.dataq.com/products/di-2008/", "confidence": "high", "claim": "Type J, K, T, B, R, S, E, N thermocouples"},
+        "supports_4_20ma": {"source_url": "https://www.dataq.com/products/di-2008/", "confidence": "high", "claim": "4-20 mA via +/-5 V range with 250 ohm shunt (R250)"},
+        "pricing": {"source_url": "https://www.dataq.com/products/di-2008/", "confidence": "high", "claim": "$599.00 unit price"}
+      }
+    }
+  ]
+}
