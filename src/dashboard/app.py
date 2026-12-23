@@ -5,14 +5,12 @@ Run: streamlit run src/dashboard/app.py
 from __future__ import annotations
 
 import sys
-from datetime import datetime
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 
 import pandas as pd
 import plotly.express as px
-import plotly.graph_objects as go
 import streamlit as st
 
 from src.dashboard import data
@@ -437,7 +435,6 @@ st.sidebar.markdown("---")
 st.sidebar.caption(
     "Evidence-backed research. Missing specs are shown as unavailable, never guessed."
 )
-st.sidebar.caption(f"Loaded {datetime.now().strftime('%Y-%m-%d %H:%M')}")
 
 
 # ---------- Hero header ----------
@@ -490,67 +487,21 @@ def view_overview():
     with cols[3]:
         kpi_card("Market gaps", _counts["market_gaps"], "Opportunities identified", "amber")
 
-    st.markdown("<div class='section-title'>Coverage & provenance</div>", unsafe_allow_html=True)
-
-    c1, c2 = st.columns([1, 1])
-    with c1:
-        conf = data.evidence_confidence_breakdown()
-        if not conf.empty:
-            fig = px.pie(
-                conf, values="count", names="confidence", hole=0.55,
-                color="confidence",
-                color_discrete_map={
-                    "high": SUCCESS, "medium": WARNING, "low": DANGER,
-                    "unavailable": NEUTRAL,
-                },
-            )
-            fig.update_traces(textinfo="percent+label", pull=[0.02] * len(conf))
-            fig.update_layout(title="Evidence confidence distribution",
-                              showlegend=True, height=330)
-            st.plotly_chart(_plotly_defaults(fig), use_container_width=True)
-        else:
-            st.info("No evidence claims yet.")
-
-    with c2:
-        tgt = data.evidence_by_target_table()
-        if not tgt.empty:
-            fig = px.bar(
-                tgt.sort_values("count"), x="count", y="target_table", orientation="h",
-                text="count",
-            )
-            fig.update_traces(marker_color=PRIMARY_LIGHT, textposition="outside")
-            fig.update_layout(title="Evidence by target table",
-                              xaxis_title="Claims", yaxis_title="", height=330)
-            st.plotly_chart(_plotly_defaults(fig), use_container_width=True)
-
-    st.markdown("<div class='section-title'>Research runs</div>", unsafe_allow_html=True)
-    df = data.runs_df()
-    if df.empty:
-        st.info("No research runs recorded yet.")
-    else:
-        st.dataframe(
-            df, use_container_width=True, hide_index=True,
-            column_config={
-                "status": st.column_config.TextColumn("Status"),
-                "discovered": st.column_config.NumberColumn("Discovered", format="%d"),
-                "persisted": st.column_config.NumberColumn("Persisted", format="%d"),
-                "errors": st.column_config.NumberColumn("Errors", format="%d"),
+    conf = data.evidence_confidence_breakdown()
+    if not conf.empty:
+        st.markdown("<div class='section-title'>Evidence confidence</div>",
+                    unsafe_allow_html=True)
+        fig = px.pie(
+            conf, values="count", names="confidence", hole=0.6,
+            color="confidence",
+            color_discrete_map={
+                "high": SUCCESS, "medium": WARNING, "low": DANGER,
+                "unavailable": NEUTRAL,
             },
         )
-
-    st.markdown("<div class='section-title'>What this platform does</div>", unsafe_allow_html=True)
-    c1, c2, c3 = st.columns(3)
-    for col, (icon, title, body) in zip([c1, c2, c3], [
-        ("◆", "Evidence-backed", "Every spec carries a source URL and a High/Medium/Low confidence tag. Nothing guessed."),
-        ("◆", "Side-by-side comparison", "Hardware channels, sensors, protocols and pricing in one normalized schema across 30+ vendors."),
-        ("◆", "Gap synthesis", "Market opportunities surfaced from feature/price distributions with concrete Adamanture product recommendations."),
-    ]):
-        with col:
-            st.markdown(
-                f"""<div class="card"><div class="card-title">{icon} {title}</div>
-                <div class="card-body">{body}</div></div>""",
-                unsafe_allow_html=True,
-            )
+        fig.update_traces(textinfo="percent+label", pull=[0.02] * len(conf))
+        fig.update_layout(showlegend=True, height=340)
+        st.plotly_chart(_plotly_defaults(fig), use_container_width=True)
 
 
 # ---------- Hardware ----------
@@ -1065,7 +1016,7 @@ views[section]()
 st.markdown(
     """
     <div class="footer-note">
-        Adamanture Market Intelligence · Evidence-backed · Built with Claude Code + Streamlit + Plotly
+        Adamanture Market Intelligence · Evidence-backed research
     </div>
     """,
     unsafe_allow_html=True,
