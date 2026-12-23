@@ -63,9 +63,28 @@ st.markdown(
         font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
     }}
 
-    /* Hide Streamlit chrome */
-    #MainMenu, footer, header {{ visibility: hidden; }}
+    /* Hide only the Streamlit menu + footer + deploy button.
+       NEVER hide the whole header — it contains the sidebar reopen arrow
+       (data-testid="collapsedControl"); hiding it traps the sidebar closed. */
+    #MainMenu {{ visibility: hidden; }}
+    footer {{ visibility: hidden; }}
     .stDeployButton {{ display: none; }}
+    header[data-testid="stHeader"] {{
+        background: transparent;
+        height: 2.5rem;
+    }}
+    /* Make the sidebar toggle clearly visible on any background */
+    [data-testid="collapsedControl"] {{
+        background: {PRIMARY};
+        color: white !important;
+        border-radius: 0 8px 8px 0;
+        box-shadow: 0 4px 12px -2px rgba(30,58,138,0.4);
+        padding: 0.3rem 0.5rem;
+        top: 0.75rem !important;
+        z-index: 999;
+    }}
+    [data-testid="collapsedControl"] svg {{ fill: white; color: white; }}
+    [data-testid="collapsedControl"]:hover {{ background: {PRIMARY_LIGHT}; }}
 
     /* Main container padding */
     .block-container {{
